@@ -47,6 +47,17 @@
       "options": "-o printer-is-shared=false"
     },
     {
+      "name": "POR-XeroxFiery_C70",
+      "description": "Portland Fiery Xerox C70",
+      "manufacturer": "Xerox",
+      "modelName": "Xerox Color C70",
+      "location": "Portland, Oregon Office",
+      "address": "lpd://10.40.57.25",
+      "ppdPath": "/Library/Printers/PPDs/Contents/Resources/Xerox Color C70.gz",
+      "driverInstallTrigger": "install_Xerox_Fiery_C60_C70",
+      "options": "-o printer-is-shared=false"
+    },
+       {
       "name": "MAL-Anchor_Room",
       "description": "Maltings Anchor Room Printer",
       "manufacturer": "Canon",
