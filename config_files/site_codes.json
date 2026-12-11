@@ -821,11 +821,10 @@
   ],
   "triggers": {
     "*.*.*": [
-      "save_selections",
-      "initial_assignment",
       "ms365_Current",
       "install_IBMPlexFonts",
-      "install_Falcon_Primary"
+      "install_Falcon_Primary",
+      "install_SAP8"
     ],
     "*.MK.*": ["install_Marks_PDFProfiles_2024", "install_marks_fonts_2025"],
     "TOR.*.*": [
@@ -877,6 +876,17 @@
         {
           "trigger": "spinyNorman",
           "path": "com.propelis.made_up_path"
+        }
+      ]
+    },
+    {
+      "listitem": "SAP GUI 8",
+      "icon": "https://use1.ics.services.jamfcloud.com/icon/hash_d50f4a256e724ed62251c8870944fec7200912a1bb5326d19669d1fae393b9e6",
+      "progresstext": "Pending",
+      "trigger_list": [
+        {
+          "trigger": "install_SAP8",
+          "path": "/Applications/SAP Clients/SAPGUI 8.10rev6"
         }
       ]
     },
