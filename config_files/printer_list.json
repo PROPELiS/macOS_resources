@@ -3,7 +3,7 @@
   "organization": "Propelis",
   "printers": [
     {
-      "name": "Xerox Fiery C70",
+      "name": "POR-XeroxFiery_C70",
       "description": "Portland Fiery Xerox C70",
       "manufacturer": "Xerox",
       "modelName": "Xerox Color C70",
