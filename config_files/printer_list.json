@@ -44,7 +44,7 @@
       "address": "lpd://10.4.217.29",
       "ppdPath": "/Library/Printers/PPDs/Contents/Resources/HP Color LaserJet M652 M653.gz",
       "driverInstallTrigger": "install_hp-printer-essentials-UniPS-6_4_0_1",
-      "options": "-o printer-is-shared=false 2"
+      "options": "-o printer-is-shared=false"
     },
     {
       "name": "MAL-Anchor_Room",
